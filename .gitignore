@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+venv/
+.env/
+
+# Output & log files
+data_output/
+*.log
+run_log.txt
+verify_result.txt
+verify_output.log
+verify_full.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
